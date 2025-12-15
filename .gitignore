@@ -1,0 +1,28 @@
+# Build directories
+bin/
+obj/
+licenses.licx
+appsettings.json
+
+Shares/DatabaseConnection.cs
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+.vscode/
+
+# Auto-generated and cache files
+*.cache
+*.log
+*.tlog
+.vs
+
+# NuGet packages
+packages/
+*.nupkg
+project.lock.json
+
+# Publish output
+.publish/
